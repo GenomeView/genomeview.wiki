@@ -5,7 +5,7 @@ This documentation is open for anyone to contribute to, just click the edit-butt
 Feel free to copy documentation from the old manual to here, there are still some pages that need to be transferred and we're happy with any help you can spare.
 
 # Quick start
-* one step guide: click the button: ![webstart](https://github.com/AbeelLab/genomeview/img/Webstart.gif)
+* one step guide: click the button: ![webstart](https://github.com/AbeelLab/genomeview.wiki/blob/master/img/Webstart.gif)
 
 # User manual
 * [[Starting GenomeView]]
