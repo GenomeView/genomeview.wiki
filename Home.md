@@ -5,7 +5,11 @@ This documentation is open for anyone to contribute to, just click the edit-butt
 Feel free to copy documentation from the old manual to here, there are still some pages that need to be transferred and we're happy with any help you can spare.
 
 # Quick start
-* one step guide: click the button: [![webstart](img/Webstart.gif)](http://genomeview.org/start/launch.jnlp)
+* one step guide: click the button: [![image](../img/Webstart.gif)](http://genomeview.org/start/launch.jnlp)
+
+
+
+
 # User manual
 * [[Starting GenomeView]]
 * [[Preparing and loading data]] -- [[Preloaded data]]
